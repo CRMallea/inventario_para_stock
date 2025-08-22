@@ -1,0 +1,25 @@
+{
+  "items": [
+    {
+      "id": "demo-1",
+      "name": "Lapicera Azul",
+      "sku": "LPZ-001",
+      "qty": 120,
+      "price": 125
+    },
+    {
+      "id": "demo-2",
+      "name": "Cuaderno A5",
+      "sku": "CUE-205",
+      "qty": 45,
+      "price": 1200
+    },
+    {
+      "id": "F16vVhHk",
+      "name": "bolsas",
+      "sku": "lpz-77",
+      "qty": 36,
+      "price": 50
+    }
+  ]
+}
